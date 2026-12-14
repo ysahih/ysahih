@@ -15,6 +15,7 @@
 
 ### Featured projects
 
+- **[Sentinel](https://github.com/ysahih/Sentinel)**: open-source RAG and AI agent platform. Grounded answers in French or English with verified citations (hybrid pgvector + full-text search), LangGraph agent with human approval, MCP server, signed webhooks. Evaluated on 80 golden items for a local model and Gemini. Python, FastAPI, PostgreSQL. [Live demo](https://sentinel-75wy.onrender.com/ui).
 - **[Sentra](https://github.com/ysahih/sentra-challenge)**: Electron meeting assistant. Offline transcription with whisper.cpp, cloud fallback behind one output contract, streaming to a React UI, and research chat over transcripts through the Claude API.
 - **[billing-service](https://github.com/ysahih/billing-service)**: webhook-driven Stripe billing. Idempotency through a unique constraint on the event id, tested by firing 8 concurrent webhooks. [Live demo](https://billing-service-tau.vercel.app).
 - **[ft_transcendence](https://github.com/ysahih/PingPong)**: real-time multiplayer platform. Next.js, NestJS, PostgreSQL, Socket.io, JWT / OAuth 2.0 / 2FA, Docker Compose.
@@ -22,6 +23,6 @@
 
 ### Stack
 
-TypeScript · Node.js · NestJS · PostgreSQL · Python (learning) · C / C++ · React · Next.js · Docker · GitHub Actions · Playwright · Cypress · Claude API · whisper.cpp
+Python · FastAPI · RAG · LangGraph · MCP · LLM evaluation · PostgreSQL / pgvector · TypeScript · Node.js · NestJS · C / C++ · React · Next.js · Docker · GitHub Actions · pytest · Playwright · Cypress · Ollama · Gemini / Claude API
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ysahih&exclude_repo=coworkinn-deploy,portfolio-deploy,watch-ecommerce,photography-portfolio,web-projects&langs_count=18&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
