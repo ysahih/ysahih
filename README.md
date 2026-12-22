@@ -1,28 +1,22 @@
-<h1 align="center">Youssef Sahih</h1>
-<p align="center"><b>Software Engineer · AI &amp; back-end</b><br/>Student at 42 Paris (RNCP level 7) · Seeking a 24-month apprenticeship (alternance) in Paris from January 2027</p>
+# Youssef Sahih
 
-<p align="center">
-    <a href="https://sahih.codes"><img src="https://img.shields.io/badge/portfolio-sahih.codes-222?style=flat"/></a>
-    <a href="https://www.linkedin.com/in/youssef-sahih/"><img src="https://img.shields.io/badge/linkedin-%230177B5?style=flat&logo=linkedin&logoColor=white"/></a>
-    <a href="mailto:youssefsahih9@gmail.com"><img src="https://img.shields.io/badge/email-youssefsahih9%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-    <a href="https://www.instagram.com/uc3f.02/"><img src="https://img.shields.io/badge/instagram-%23E4415F?style=flat&logo=instagram&logoColor=white"/></a>
-    <a href="https://twitter.com/uc3f02"><img src="https://img.shields.io/badge/twitter-%231FA1F1?style=flat&logo=twitter&logoColor=white"/></a>
-</p>
+Software engineer, AI and back-end. Student at 42 Paris, looking for a **24-month apprenticeship (alternance) from January 2027** in Paris / Île-de-France.
 
----
+[sahih.codes](https://sahih.codes) · [LinkedIn](https://www.linkedin.com/in/youssef-sahih/) · [youssefsahih9@gmail.com](mailto:youssefsahih9@gmail.com) · [CV en français](https://sahih.codes/cv.pdf) · [Résumé](https://sahih.codes/resume.pdf)
 
-3 years of experience, 26 months of it in production on a Belgian QHSE SaaS (React / TypeScript): 138 merged pull requests, a data layer wired to REST APIs, and ownership of the end-to-end suite (109 Cypress specs, 133 Playwright tests in CI).
+Three years of experience, 26 months of it in production on a Belgian SaaS: 138 pull requests merged after review, 109 Cypress specs and 133 Playwright tests in CI.
 
-### Featured projects
+## Projects
 
-- **[Sentinel](https://github.com/ysahih/Sentinel)**: open-source RAG and AI agent platform. Grounded answers in French or English with verified citations (hybrid pgvector + full-text search), LangGraph agent with human approval, MCP server, signed webhooks. Evaluated on 80 golden items for a local model and Gemini. Python, FastAPI, PostgreSQL. [Live demo](https://sentinel-75wy.onrender.com/ui).
-- **[Sentra](https://github.com/ysahih/sentra-challenge)**: Electron meeting assistant. Offline transcription with whisper.cpp, cloud fallback behind one output contract, streaming to a React UI, and research chat over transcripts through the Claude API.
-- **[billing-service](https://github.com/ysahih/billing-service)**: webhook-driven Stripe billing. Idempotency through a unique constraint on the event id, tested by firing 8 concurrent webhooks. [Live demo](https://billing-service-tau.vercel.app).
-- **[ft_transcendence](https://github.com/ysahih/PingPong)**: real-time multiplayer platform. Next.js, NestJS, PostgreSQL, Socket.io, JWT / OAuth 2.0 / 2FA, Docker Compose.
-- **[IRC](https://github.com/ysahih/IRC)**: IRC server in C++98 with raw sockets and non-blocking I/O.
+**[Sentinel](https://github.com/ysahih/Sentinel)** · Python, FastAPI, PostgreSQL, LangGraph, MCP, n8n · [live demo](https://sentinel-75wy.onrender.com/ui)
+Answers questions from an organisation's documents and verifies every quote against its source. Its agent waits for a person before changing anything, and four n8n workflows connect it to email, Google Sheets, Discord and Slack. Evaluated on 80 reference cases.
 
-### Stack
+**[billing-service](https://github.com/ysahih/billing-service)** · TypeScript, Next.js, PostgreSQL, Stripe · [live demo](https://billing-service-tau.vercel.app)
+Subscription billing driven by webhooks. A test sends 8 copies of one event at the same time and checks that exactly one is applied.
 
-Python · FastAPI · RAG · LangGraph · MCP · LLM evaluation · PostgreSQL / pgvector · TypeScript · Node.js · NestJS · C / C++ · React · Next.js · Docker · GitHub Actions · pytest · Playwright · Cypress · Ollama · Gemini / Claude API
+**[Sentra](https://github.com/ysahih/sentra-challenge)** · Electron, React, whisper.cpp
+Meeting assistant: offline or cloud transcription, then questions over the transcripts.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ysahih&exclude_repo=coworkinn-deploy,portfolio-deploy,watch-ecommerce,photography-portfolio,web-projects&langs_count=18&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+**In C and C++, with teammates at 1337 (42 Network)** · [cub3D](https://github.com/ysahih/cub3D), a raycaster · [Sash](https://github.com/ysahih/Sash), a Unix shell · [IRC](https://github.com/ysahih/IRC), a server on raw sockets
+
+cub3D and Sash run in the browser on [sahih.codes](https://sahih.codes), compiled from this code to WebAssembly.
