@@ -1,6 +1,6 @@
 # Youssef Sahih
 
-Software engineer, AI and back-end. Student at 42 Paris, looking for a **24-month apprenticeship (alternance) from January 2027** in Paris / Île-de-France.
+Full-stack and AI software engineer at 42 Paris. I build whole applications, from interface to database, and I build and evaluate LLM agents in Python. Looking for a 24-month apprenticeship (alternance), start January to April 2027, in Paris / Île-de-France.
 
 [sahih.codes](https://sahih.codes) · [LinkedIn](https://www.linkedin.com/in/youssef-sahih/) · [youssefsahih9@gmail.com](mailto:youssefsahih9@gmail.com) · [CV en français](https://sahih.codes/cv.pdf) · [Résumé](https://sahih.codes/resume.pdf)
 
